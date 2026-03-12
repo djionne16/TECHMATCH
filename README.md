@@ -1,59 +1,90 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+🖥️ TechMatch - Plateforme d'Aide au Choix PC
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Plateforme web complète pour aider les utilisateurs à trouver ou construire leur PC idéal. Deux modes adaptés à chaque niveau : un comparateur simple pour les novices et un configurateur avancé pour les experts.
 
-## About Laravel
+![Laravel](https://img.shields.io/badge/Laravel-12-red?logo=laravel)
+![Vue.js](https://img.shields.io/badge/Vue.js-3-green?logo=vue.js)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-blue?logo=tailwindcss)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🎯 Concept
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+| Mode Novice | Mode Expert |
+|-------------|-------------|
+| Pour les débutants | Pour les passionnés |
+| Recherche de PC complets | Configuration sur-mesure |
+| Comparaison simple | Graphe interactif |
+| Choix guidé | Contrôle total |
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## ✨ Fonctionnalités
 
-## Learning Laravel
+### 👶 Mode Novice - Comparateur PC
+- 🔍 Recherche de PC complets selon vos besoins
+- ⚖️ Comparaison côte à côte entre plusieurs PC
+- 🏷️ Filtres par usage (gaming, bureautique, création)
+- 💰 Tri par prix et rapport qualité/prix
+- 📋 Fiches détaillées simplifiées
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### 🧑‍💻 Mode Expert - Configurateur visuel
+- 🔗 Interface de configuration par graphe interactif (Vue Flow)
+- 🔌 Visualisation des connexions entre composants (carte mère, CPU, GPU, RAM, stockage)
+- 📊 Système de tri par score de performance avec badges visuels
+- ⚡ Vérification de compatibilité en temps réel (socket CPU, chipset, type de RAM)
+- 💰 Calcul automatique du prix total TTC/HT
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 📄 Génération de devis PDF
+- Export PDF professionnel avec récapitulatif
+- 📈 Affichage des scores de performance
+- 🧾 Calcul automatique de la TVA (20%)
+- 🎨 Design moderne avec barre de performance globale
 
-## Laravel Sponsors
+### 🗄️ Base de données
+- 43+ composants PC (processeurs, cartes graphiques, RAM, stockage, alimentations, boîtiers)
+- 📋 Spécifications techniques détaillées
+- 🖼️ Images des produits
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🛠️ Stack Technique
 
-### Premium Partners
+| Technologie | Version | Usage |
+|-------------|---------|-------|
+| Laravel | 12 | Backend API & Controllers |
+| Vue.js | 3 | Frontend réactif |
+| Inertia.js | 2 | SPA sans API |
+| Tailwind CSS | 4 | Styling |
+| Vue Flow | - | Graphe interactif (Mode Expert) |
+| DomPDF | 3 | Génération PDF |
+| SQLite/MySQL | - | Base de données |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 🚀 Installation
+```bash
+# Cloner le projet
+git clone https://github.com/djionne16/techmatch.git
+cd techmatch
 
-## Contributing
+# Installer les dépendances
+composer install
+npm install
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+# Configuration
+cp .env.example .env
+php artisan key:generate
 
-## Code of Conduct
+# Base de données
+php artisan migrate
+php artisan db:seed --class=ComponentSeeder
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# Lancer le projet
+php artisan serve
+npm run dev
+```
 
-## Security Vulnerabilities
+## 📸 Captures d'écran
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+*À venir*
 
-## License
+## 📝 Licence
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Ce projet est sous licence MIT.
+
+## 👤 Auteur
+
+- GitHub: [@djionne16](https://github.com/djionne16)
